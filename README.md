@@ -18,14 +18,14 @@ This is the main webpage. It includes semantic HTML5 elements, a profile image w
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Personal portfolio webpage created for the Power Learn Project Web Development Week 1 assignment.">
     <meta name="author" content="Abdirizak Hassan">
-    <title>Abdirizak Hassan | Web Development Portfolio</title>
+    <title>Mohamed Hassan | Web Development Portfolio</title>
 </head>
 
 <body>
 
     <!-- Website Header -->
     <header>
-        <h1>Abdirizak Hassan</h1>
+        <h1>Mohamed Hassan</h1>
         <p>Aspiring Web Developer | Power Learn Project Student</p>
 
         <!-- Main Navigation -->
@@ -49,7 +49,7 @@ This is the main webpage. It includes semantic HTML5 elements, a profile image w
             <figure>
                 <img
                     src="images/profile.jpg"
-                    alt="Profile photograph of Abdirizak Hassan"
+                    alt="Profile photograph of Mohamed Hassan"
                     width="200"
                 >
                 <figcaption>My Web Development Learning Journey</figcaption>
