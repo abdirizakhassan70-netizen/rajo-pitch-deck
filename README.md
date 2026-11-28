@@ -473,7 +473,7 @@ This is the professional documentation displayed when someone opens your GitHub 
 ## My First Web Page
 
 ### Student Information
-- **Name:** Abdirizak Hassan
+- **Name:** Mohamed Hassan Diriye
 - **Program:** Power Learn Project (PLP)
 - **Module:** Web Development
 - **Week:** 1
