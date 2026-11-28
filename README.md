@@ -6,7 +6,7 @@ Web Development
 PLP Web Development – Week 1 Assignment
 My First Web Page
 Revised assignment
-Student: Abdirizak Hassan
+Student: Mohamed Hassan Diriye
 Program: Power Learn Project (PLP)
 Module: Web Development
 Week: 1
