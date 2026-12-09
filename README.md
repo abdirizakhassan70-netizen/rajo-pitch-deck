@@ -303,7 +303,7 @@ This is the main webpage. It includes semantic HTML5 elements, a profile image w
     <!-- Website Footer -->
     <footer>
         <p>
-            &copy; 2026 Abdirizak Hassan.
+            &copy; 2026 Mohamed Hassan.
             Created as part of the Power Learn Project
             Web Development Week 1 assignment.
         </p>
@@ -453,7 +453,7 @@ This is the main webpage. It includes semantic HTML5 elements, a profile image w
     <!-- Website Footer -->
     <footer>
         <p>
-            &copy; 2026 Abdirizak Hassan.
+            &copy; 2026 Mohamed Hassan.
             Created as part of the Power Learn Project
             Web Development Week 1 assignment.
         </p>
@@ -604,7 +604,7 @@ In future projects, I plan to:
 
 ## 10. Author
 
-**Abdirizak Hassan**
+**Mohamed Hassan**
 
 Power Learn Project (PLP) Student
 
@@ -620,7 +620,7 @@ GitHub: https://github.com/abdirizakhassan70-netizen
 ## My First Web Page
 
 ### Student Information
-- **Name:** Abdirizak Hassan
+- **Name:** Mohamed Hassan
 - **Program:** Power Learn Project (PLP)
 - **Module:** Web Development
 - **Week:** 1
@@ -755,7 +755,7 @@ In future projects, I plan to:
 
 ## 10. Author
 
-**Abdirizak Hassan**
+**Mohamed Hassan**
 
 Power Learn Project (PLP) Student
 
